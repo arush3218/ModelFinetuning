@@ -37,6 +37,3 @@ Thumbs.db
 
 # Jupyter
 .ipynb_checkpoints/
-
-# Files not needed for OCR project
-cifarTRY.py

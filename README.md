@@ -1,13 +1,26 @@
-# OCR Program
+# Model Fine-tuning Projects
 
+This repository contains machine learning projects for OCR and image classification.
+
+## Projects
+
+### 1. OCR Program (`ocr.py`)
 A simple yet powerful OCR (Optical Character Recognition) program using Tesseract.
 
-## Features
+### 2. CIFAR-10 Fine-tuning (`cifarTRY.py`)
+Fine-tune ResNet18 on CIFAR-10 dataset using transfer learning.
 
+#### Features
 - Extract text from images
 - Get detailed analysis with confidence scores
 - Bounding box coordinates for detected text
 - Support for multiple image formats (PNG, JPG, JPEG, etc.)
+
+#### CIFAR-10 Fine-tuning Features
+- Transfer learning with pretrained ResNet18
+- ImageNet weights for better initialization
+- Training on CIFAR-10 dataset (10 classes)
+- Proper normalization for pretrained models
 
 ## Prerequisites
 
@@ -42,12 +55,17 @@ pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tessera
 
 ## Usage
 
-Run the program:
+### OCR Program
 ```bash
 python ocr.py
 ```
-
 Enter the path to your image when prompted, and the program will extract and display the text.
+
+### CIFAR-10 Fine-tuning
+```bash
+python cifarTRY.py
+```
+The script will download CIFAR-10 data (if needed) and train ResNet18 for 5 epochs.
 
 ## Example
 
@@ -71,9 +89,11 @@ Text: 'World!' | Confidence: 94% | Position: (80, 20)
 ## Requirements
 
 - Python 3.8+
+- PyTorch 2.0+
+- torchvision
 - pytesseract
 - Pillow
-- Tesseract OCR engine
+- Tesseract OCR engine (for OCR only)
 
 ## License
 
